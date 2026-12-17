@@ -1,0 +1,4 @@
+pyscipopt
+networkx
+matplotlib
+tsplib95
